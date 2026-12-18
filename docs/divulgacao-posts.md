@@ -10,10 +10,10 @@ Objetivo: levar os posts a quem pode aproveitar, sem venda. Cada post sai no Lin
 | qua 23/12, 11h | Grupos de WhatsApp | Post 1 (versão curta) |
 | seg 28/12, 11h | LinkedIn | Post 2: kanban com agentes |
 | qua 30/12, 11h | Grupos de WhatsApp | Post 2 (versão curta) |
-| qui 07/01, 11h | LinkedIn | Post 3: teste de contraste (com o link do `kanban-core` se já estiver público; senão, sem link e depois um comentário) |
+| qui 07/01, 11h | LinkedIn | Post 3: teste de contraste (já com o link do `kanban-core-py`, público desde 18/12) |
 | seg 11/01, 11h | Grupos de WhatsApp | Post 3 (versão curta) |
 
-Regras: no máximo 1 publicação por dia; nada nos dias 24, 25 e 31/12; se a data do post 3 cair antes de o `kanban-core` ficar público, publicar sem link e acrescentar o link em comentário depois (tarefa `post-contraste-link-kanban-core`). Depois de cada publicação, anotar o link da publicação e o que rendeu (curtidas, comentários, visitas) em uma linha no `metricas.py` do PM, sem dado pessoal.
+Regras: no máximo 1 publicação por dia; nada nos dias 24, 25 e 31/12. Depois de cada publicação, anotar o link da publicação e o que rendeu (curtidas, comentários, visitas) em uma linha no `metricas.py` do PM, sem dado pessoal.
 
 ## Textos (rascunho para aprovação)
 
