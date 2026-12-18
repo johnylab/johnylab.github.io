@@ -39,7 +39,7 @@ Para ter um ponto de referência: preto sobre branco dá 21:1. O cinza `#777777`
 
 ## O teste
 
-Meu framework de kanban guarda as cores em um arquivo de tokens CSS (variáveis como `--text`, `--muted`, `--card`), com um bloco para o tema claro e outro para o escuro. O teste lê esse arquivo com uma expressão regular, monta os dois temas e verifica combinações:
+Meu [framework de kanban](https://github.com/johnylab/kanban-core-py), de código aberto, guarda as cores em um arquivo de tokens CSS (variáveis como `--text`, `--muted`, `--card`), com um bloco para o tema claro e outro para o escuro. O teste lê esse arquivo com uma expressão regular, monta os dois temas e verifica combinações:
 
 - cada cor de texto (normal, secundário, destaque, erro, aviso, sucesso) sobre cada fundo (página, coluna, cartão): **mínimo de 4,5:1**;
 - a borda de controles sobre o cartão: **mínimo de 3:1**, que é o critério do WCAG para componentes de interface;
@@ -59,3 +59,5 @@ Cada combinação roda em um `subTest`, então, quando falha, a mensagem diz exa
 Isso não substitui teste com leitor de tela, navegação por teclado ou o olhar de quem usa. Contraste é uma parte pequena e **mensurável** da acessibilidade, e é exatamente por ser mensurável que vale automatizar. O restante continua exigindo gente.
 
 Se você já tem tokens de cor em um arquivo, o custo para copiar essa ideia é de umas 50 linhas.
+
+O teste completo está em [`tests/test_contraste.py`](https://github.com/johnylab/kanban-core-py/blob/main/tests/test_contraste.py).
