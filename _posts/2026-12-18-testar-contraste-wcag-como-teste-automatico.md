@@ -1,7 +1,7 @@
 ---
 title: "Testar contraste de cores como teste automático (sem abrir o navegador)"
 excerpt: "O mínimo de contraste do WCAG é uma conta, e conta cabe num teste unitário. Como transformei as cores de uma interface em uma verificação que falha sozinha quando alguém estraga."
-date: 2026-12-28T12:00:00.000Z
+date: 2026-12-18T12:00:00.000Z
 tags:
   - acessibilidade
   - testes
@@ -11,7 +11,6 @@ categories:
   - QA e automação
 ---
 
-<!-- RASCUNHO: não publicado. Código e números conferidos no teste de contraste do meu framework de kanban (repositório privado; rodei a suíte: 4 testes passam). Aguardando OK do João. -->
 
 Acessibilidade costuma virar checklist que alguém lembra de olhar "antes de entregar". O problema é que cor muda o tempo todo: um ajuste de tema, um tom de verde que "ficou mais bonito", e o texto passa a ser difícil de ler para muita gente. Olhar a tela não resolve: a diferença entre passar e reprovar é pequena demais para o olho.
 

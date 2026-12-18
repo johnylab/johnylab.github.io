@@ -1,7 +1,7 @@
 ---
 title: "Porcentagem alta não é motivo para economizar: como monitoro meu consumo no Claude Code"
 excerpt: "90% do limite com 10 minutos para o reinício está ótimo; 40% com quatro dias pela frente pode não estar. Um monitor pequeno compara o ritmo de uso com o tempo que falta."
-date: 2026-12-21T12:00:00.000Z
+date: 2026-12-18T12:00:00.000Z
 tags:
   - ia
   - claude-code
@@ -11,7 +11,6 @@ categories:
   - IA aplicada
 ---
 
-<!-- RASCUNHO: não publicado. Fatos conferidos em claude-code-usage-monitor (README.md, hooks/usage.py, comando simulate). Aguardando OK do João. -->
 
 O plano do Claude Code tem dois limites que andam juntos: uma janela de 5 horas e uma de 7 dias. A tela mostra quanto você já usou de cada uma, em porcentagem. O problema é que a porcentagem sozinha engana.
 

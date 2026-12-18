@@ -1,7 +1,7 @@
 ---
 title: "O que aprendi organizando vários projetos com um kanban e agentes de IA"
 excerpt: "Uma fonte para cada fato, uma fila única de decisão e agentes que só preparam. Regras que funcionaram, e uma que tive de desfazer."
-date: 2026-12-23T12:00:00.000Z
+date: 2026-12-18T12:00:00.000Z
 tags:
   - ia
   - agentes
@@ -11,7 +11,6 @@ categories:
   - IA aplicada
 ---
 
-<!-- RASCUNHO: não publicado. Fatos conferidos em ~/.claude/plans/kanban.md e ~/.claude/plans/README.md. Sem dados pessoais. Aguardando OK do João. -->
 
 Toco vários projetos ao mesmo tempo: sites, repositórios, textos. Para não perder o fio, uso uma pasta que funciona como "gerente de projetos" e um quadro kanban local, com o Claude Code como assistente. Depois de algumas semanas, o que mais me ajudou não foi nenhuma ferramenta nova, e sim um punhado de regras. Aqui estão as que funcionaram.
 
