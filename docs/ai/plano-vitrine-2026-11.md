@@ -1,5 +1,7 @@
 # Plano da vitrine do site (2026-11)
 
+> **Situação 18/12/2026:** o João parou cursos, mentorias, vídeos, monetização, marca e campanhas; o foco é conteúdo no site e conversa no WhatsApp. **Superado:** seção 4 (serviços de carreira e inglês), o anúncio de serviços na seção 5, o rebranding e a dependência de `marca.md`/`ofertas.md`. **Continua válido:** seção 1 (destaques open source), seção 2 (fotos, se o João quiser) e a divulgação dos posts (`../divulgacao-posts.md`). Histórico abaixo mantido.
+
 Complementa, sem repetir: `audit-2026-10-15.md` (situação no topo) e `plan-compressao-midia.md` (fases de compressão). O calendário de posts e a rotação de LinkedIn ficam no repo `job-search` (`networking/drafts/`); a oferta e o preço dos serviços de carreira ficam em `~/.claude/plans/detalhes/gift.md`. Próximas ações: `~/.claude/plans/tarefas.json` (projeto `johnylab-site-pages`).
 
 Regras do site que valem aqui: nunca inventar fato (fonte: `job-search/resumes/resume.md`); sem dado pessoal; acessibilidade (`alt`, `prefers-reduced-motion`); commit e push diretos, corrigindo na hora se o build do Pages falhar.
