@@ -7,13 +7,18 @@ Objetivo: levar os posts a quem pode aproveitar, sem venda. Cada post sai no Lin
 | Quando | Canal | O quê |
 |---|---|---|
 | seg 21/12, 11h | LinkedIn | Post 1: consumo no Claude Code |
-| qua 23/12, 11h | Grupos de WhatsApp | Post 1 (versão curta) |
-| seg 28/12, 11h | LinkedIn | Post 2: kanban com agentes |
-| qua 30/12, 11h | Grupos de WhatsApp | Post 2 (versão curta) |
-| qui 07/01, 11h | LinkedIn | Post 3: teste de contraste (já com o link do `kanban-core-py`, público desde 18/12) |
-| seg 11/01, 11h | Grupos de WhatsApp | Post 3 (versão curta) |
+| ter 22/12, 11h | Grupos de WhatsApp | Post 1 (versão curta), 3 primeiros grupos da Lista A |
+| qua 23/12, 11h | Grupos de WhatsApp | Post 1, 3 últimos grupos da Lista A |
+| 24/12 a 31/12 | pausa | sem envio (decisão do João, 21/12) |
+| sex 01/01, 11h | LinkedIn | Post 2: kanban com agentes |
+| sáb 02/01, 11h | Grupos de WhatsApp | Post 2, 3 primeiros da Lista A |
+| dom 03/01, 11h | Grupos de WhatsApp | Post 2, 3 últimos da Lista A |
+| seg 04/01, 11h | Grupos de WhatsApp | Post 2, Lista B (startups, 5 grupos) |
+| ter 05/01, 11h | LinkedIn | Post 3: teste de contraste (com o link do `kanban-core-py`, público desde 18/12) |
+| qua 06/01, 11h | Grupos de WhatsApp | Post 3, 3 primeiros da Lista A |
+| qui 07/01, 11h | Grupos de WhatsApp | Post 3, 3 últimos da Lista A |
 
-Regras: no máximo 1 publicação por dia; nada nos dias 24, 25 e 31/12. Depois de cada publicação, anotar o link da publicação e o que rendeu (curtidas, comentários, visitas) em uma linha no `metricas.py` do PM, sem dado pessoal.
+Regras: pelo menos 1 divulgação por dia fora da pausa (pedido do João, 21/12); no máximo 6 grupos por dia. Depois de cada publicação, anotar o link da publicação e o que rendeu (curtidas, comentários, visitas) em uma linha no `metricas.py` do PM, sem dado pessoal. Depois de 07/01 não há texto novo: segue só com post novo.
 
 ## Textos (rascunho para aprovação)
 
