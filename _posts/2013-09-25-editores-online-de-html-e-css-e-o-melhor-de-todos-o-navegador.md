@@ -11,7 +11,7 @@ excerpt: |-
 img: null
 ---
 
-A Mozilla lançou oficialmente seu <a href="https://thimble.mozilla.org/pt-BR/" target="_blank">novo editor online e gratuito de HTML e CSS</a>. Batizado como Thimble, o editor é simples e funcional. Além de não precisar de nenhum cadastro para começar a usá-lo, o serviço sugere alguns modelos de projetos para praticar.
+A Mozilla lançou oficialmente seu novo editor online e gratuito de HTML e CSS. Batizado como Thimble, o editor é simples e funcional. Além de não precisar de nenhum cadastro para começar a usá-lo, o serviço sugere alguns modelos de projetos para praticar.
 
 ![Thimble da Mozilla](https://raw.githubusercontent.com/wiki/mozilla/thimble.webmaker.org/tutorial.gif)
 
@@ -27,7 +27,7 @@ Apesar de ser uma grande ideia (e bem didática), o Thimble não é nenhuma novi
 
 ![jsFiddle](https://visualstudiomagazine.com/articles/2012/01/10/~/media/ECG/visualstudiomagazine/Images/2012/01/wcpap_jsfiddle11002fig.ashx)
 
-O <a href="http://jsfiddle.net" target="_blank">jsFiddle</a> é um serviço completo para se testar <em lang="en" title="Trechos independentes de código.">snippets</em> sem ter de salvar vários arquivos de código. Até mesmo membros de grandes organizações, como o <a href="http://johnylab.net/?id=117"><abbr lang="en" title="Web Hypertext Application Technology Working Group">WHATWG</abbr></a> o utilizam para compartilhar testes. Você pode incluir automaticamente uma biblioteca de javascript, como a jQery, ou uma folha de estilos CSS já disponível, e digitar apenas o trecho de código que deseja testar. Perfeito para se praticar conceitos tanto de HTML como de CSS e javascript. A tela pode ser dividida em até quatro painéis: um para o HTML, um para o CSS adicional, um para a programação, e o último mostra o resultado de todos os outros funcionando em conjunto.
+O <a href="http://jsfiddle.net" target="_blank">jsFiddle</a> é um serviço completo para se testar <em lang="en" title="Trechos independentes de código.">snippets</em> sem ter de salvar vários arquivos de código. Até mesmo membros de grandes organizações, como o <abbr lang="en" title="Web Hypertext Application Technology Working Group">WHATWG</abbr> o utilizam para compartilhar testes. Você pode incluir automaticamente uma biblioteca de javascript, como a jQery, ou uma folha de estilos CSS já disponível, e digitar apenas o trecho de código que deseja testar. Perfeito para se praticar conceitos tanto de HTML como de CSS e javascript. A tela pode ser dividida em até quatro painéis: um para o HTML, um para o CSS adicional, um para a programação, e o último mostra o resultado de todos os outros funcionando em conjunto.
 
 ### The Code Player
 

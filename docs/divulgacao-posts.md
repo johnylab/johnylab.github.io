@@ -31,21 +31,21 @@ Escrevi como monitoro isso com um monitor pequeno em Python (público, no meu Gi
 
 https://johnylab.com.br/blog/porcentagem-alta-nao-e-motivo-para-economizar-claude-code/
 
-### Post 1: WhatsApp (qua 23/12)
+### Post 1: WhatsApp (ter 22/12 e qua 23/12)
 Escrevi um texto curto sobre como acompanho meu consumo no Claude Code olhando o ritmo de uso, e não a porcentagem. Se você usa a ferramenta, pode ser útil: https://johnylab.com.br/blog/porcentagem-alta-nao-e-motivo-para-economizar-claude-code/
 
-### Post 2: LinkedIn (seg 28/12)
+### Post 2: LinkedIn (sex 01/01)
 Toco vários projetos ao mesmo tempo e uso um quadro kanban local com o Claude Code como assistente. Três regras funcionaram: uma fonte para cada fato, uma fila única de decisão e agentes que só preparam, sem decidir nem publicar. Uma regra eu tive de desfazer, e conto qual no texto.
 
 https://johnylab.com.br/blog/o-que-aprendi-organizando-projetos-com-kanban-e-agentes-de-ia/
 
-### Post 2: WhatsApp (qua 30/12)
+### Post 2: WhatsApp (sáb 02/01 a seg 04/01)
 Publiquei o que aprendi organizando vários projetos com um kanban e agentes de IA (o que funcionou e o que tive de desfazer): https://johnylab.com.br/blog/o-que-aprendi-organizando-projetos-com-kanban-e-agentes-de-ia/
 
-### Post 3: LinkedIn (qui 07/01)
+### Post 3: LinkedIn (ter 05/01)
 O contraste mínimo do WCAG é uma conta, e conta cabe num teste unitário. Transformei as cores da interface do meu kanban em uma verificação que falha sozinha quando alguém estraga o tema, sem abrir o navegador. O texto mostra o código e os dois tons do tema claro que reprovaram.
 
 https://johnylab.com.br/blog/testar-contraste-wcag-como-teste-automatico/
 
-### Post 3: WhatsApp (seg 11/01)
+### Post 3: WhatsApp (qua 06/01 e qui 07/01)
 Texto novo: como testar contraste de cores (WCAG) como teste automático, sem abrir o navegador: https://johnylab.com.br/blog/testar-contraste-wcag-como-teste-automatico/
