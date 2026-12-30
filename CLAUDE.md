@@ -1,7 +1,7 @@
 # johnylab.github.io — instruções para sessões de IA
 
 Site pessoal do **João Ferreira** (Santos, SP): https://johnylab.com.br. Jekyll + GitHub Pages
-(`kramdown`, `jekyll-paginate`, `jekyll-sitemap`). Home e páginas em **inglês**; **blog em português**.
+(`kramdown`, `jekyll-paginate`, `jekyll-sitemap`). Home e páginas bilíngues (EN e PT-BR); **blog só em português**.
 
 ## Comandos
 - `bundle exec jekyll serve` — preview local (http://127.0.0.1:4000)
@@ -15,6 +15,7 @@ Site pessoal do **João Ferreira** (Santos, SP): https://johnylab.com.br. Jekyll
 - `_config.yml` — título/descrição/SEO. `_data/vcard.yml` — contato e redes.
 - `_posts/AAAA-MM-DD-slug.md` — blog (front matter: title, excerpt, date, tags, categories, image.path/alt).
 - `_layouts/`, `_includes/`, `css/`, `img/` — tema e mídia. `_drafts/` — rascunhos de posts.
+- `media-src/` (originais, fora do build) + `scripts/optimize-media.sh` — regeram as imagens otimizadas.
 - `docs/` — `divulgacao-posts.md` (cronograma de divulgação) e `docs/ai/` (memória, auditoria e planos).
 
 ## Regras (obrigatórias)
@@ -25,7 +26,7 @@ Site pessoal do **João Ferreira** (Santos, SP): https://johnylab.com.br. Jekyll
 4. **Não reaproveitar a história "async-events/billing" do Dappier** — nunca aconteceu (ver `docs/ai/memory.md`).
 5. Decisões editoriais já tomadas pelo João (não reverter): removeu "married" e "Family oriented"; mantém "father of three".
 6. Posts de blog: sempre **rascunho primeiro** (arquivo em `_drafts/`), em PT, tom direto e prático; só vai para `_posts/` com a aprovação do João.
-7. Acessibilidade e performance importam: `alt` em toda imagem, respeitar `prefers-reduced-motion` (já usado no vídeo da home).
+7. Acessibilidade e performance importam: `alt` em toda imagem, respeitar `prefers-reduced-motion`.
 8. Pronomes: se não declarados, use they/them para terceiros.
 
 ## Skills e comandos (`.claude/`)

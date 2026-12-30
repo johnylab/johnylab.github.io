@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Gera mídia otimizada a partir dos originais (idempotente). Requer: ffmpeg, gifsicle, cwebp, sips.
-# Originais em media-src/ (excluída do build). Saída: assets/video, img/.
+# Gera mídia otimizada a partir dos originais (idempotente). Requer: ffmpeg, gifsicle, gif2webp, cwebp, sips.
+# Originais em media-src/ (excluída do build). Saída: img/.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 # GIFs -> WebP animado
